@@ -1,0 +1,340 @@
+/* =========================================================
+   SevaConnect — Design Tokens & Global Styles
+   Palette: cool off-white surface, deep indigo -> violet gradient
+   Type: Sora (display) + Inter (body/UI)
+   ========================================================= */
+
+@import url("https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Inter:wght@400;500;600;700&display=swap");
+
+:root {
+  /* --- Color --- */
+  --color-surface: #ffffff;
+  --color-surface-alt: #f6f7fb;
+  --color-ink: #14152b;
+  --color-ink-soft: #565875;
+  --color-line: #e6e7f2;
+
+  --color-primary: #2541b2;      /* deep blue */
+  --color-primary-dark: #1b2f85;
+  --color-accent: #7c3aed;       /* purple */
+  --color-accent-soft: #efe9ff;
+
+  --color-success: #16a34a;
+  --color-warning: #d97706;
+  --color-danger: #dc2626;
+  --color-star: #f5a623;
+
+  --gradient-brand: linear-gradient(135deg, #2541b2 0%, #7c3aed 100%);
+  --gradient-surface: linear-gradient(180deg, #f6f7fb 0%, #ffffff 100%);
+
+  /* --- Type --- */
+  --font-display: "Sora", "Inter", sans-serif;
+  --font-body: "Inter", sans-serif;
+
+  /* --- Radius / Shadow --- */
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-pill: 999px;
+
+  --shadow-sm: 0 1px 2px rgba(20, 21, 43, 0.06);
+  --shadow-md: 0 8px 24px rgba(20, 21, 43, 0.08);
+  --shadow-lg: 0 20px 48px rgba(37, 65, 178, 0.16);
+
+  /* --- Layout --- */
+  --container-w: 1180px;
+  --nav-h: 76px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  color: var(--color-ink);
+  background: var(--color-surface);
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--font-display);
+  margin: 0;
+  line-height: 1.15;
+  color: var(--color-ink);
+}
+
+p {
+  margin: 0;
+  color: var(--color-ink-soft);
+  line-height: 1.6;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font-family: var(--font-body);
+  cursor: pointer;
+  border: none;
+}
+
+ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+.container {
+  width: 100%;
+  max-width: var(--container-w);
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+/* --- Buttons --- */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 13px 24px;
+  border-radius: var(--radius-pill);
+  font-weight: 600;
+  font-size: 0.95rem;
+  transition: transform 0.15s ease, box-shadow 0.15s ease, background 0.15s ease;
+  white-space: nowrap;
+}
+
+.btn:active {
+  transform: scale(0.98);
+}
+
+.btn-primary {
+  background: var(--gradient-brand);
+  color: #fff;
+  box-shadow: var(--shadow-md);
+}
+
+.btn-primary:hover {
+  box-shadow: var(--shadow-lg);
+  transform: translateY(-2px);
+}
+
+.btn-outline {
+  background: transparent;
+  color: var(--color-primary);
+  border: 1.5px solid var(--color-line);
+}
+
+.btn-outline:hover {
+  border-color: var(--color-primary);
+  background: var(--color-accent-soft);
+}
+
+.btn-ghost {
+  background: transparent;
+  color: var(--color-ink);
+  padding: 10px 16px;
+}
+
+.btn-ghost:hover {
+  color: var(--color-primary);
+}
+
+.btn-block {
+  width: 100%;
+}
+
+/* --- Reusable surfaces --- */
+.card {
+  background: var(--color-surface);
+  border: 1px solid var(--color-line);
+  border-radius: var(--radius-md);
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-md);
+  border-color: transparent;
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 4px 10px;
+  border-radius: var(--radius-pill);
+  font-size: 0.78rem;
+  font-weight: 600;
+}
+
+.badge-verified {
+  background: #e8f8ee;
+  color: var(--color-success);
+}
+
+/* --- Section rhythm --- */
+.section {
+  padding: 88px 0;
+}
+
+.section-head {
+  max-width: 620px;
+  margin: 0 0 48px;
+}
+
+.section-head h2 {
+  font-size: clamp(1.7rem, 2.4vw, 2.4rem);
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+
+.section-head p {
+  margin-top: 12px;
+  font-size: 1.05rem;
+}
+
+/* --- Utility --- */
+.text-gradient {
+  background: var(--gradient-brand);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+@media (max-width: 900px) {
+  .section {
+    padding: 64px 0;
+  }
+}
+
+/* --- Shared small page hero (Services / Jobs / About / Contact) --- */
+.page-hero {
+  background: var(--gradient-surface);
+  padding: 56px 0 40px;
+  border-bottom: 1px solid var(--color-line);
+}
+
+.page-hero h1 {
+  font-size: clamp(1.8rem, 3vw, 2.4rem);
+  font-weight: 800;
+  letter-spacing: -0.01em;
+}
+
+.page-hero p {
+  margin-top: 10px;
+  font-size: 1.05rem;
+  max-width: 520px;
+}
+
+.empty-state {
+  padding: 48px 24px;
+  text-align: center;
+}
+
+/* --- Shared form field (Contact / Login / Register) --- */
+.form-field {
+  margin-bottom: 18px;
+}
+
+.form-field label {
+  display: block;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--color-ink);
+  margin-bottom: 8px;
+}
+
+.form-field input,
+.form-field select,
+.form-field textarea {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid var(--color-line);
+  border-radius: var(--radius-sm);
+  font-size: 0.92rem;
+  font-family: var(--font-body);
+  color: var(--color-ink);
+  background: #fff;
+  outline: none;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.form-field input:focus,
+.form-field select:focus,
+.form-field textarea:focus {
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 3px var(--color-accent-soft);
+}
+
+.form-field textarea {
+  resize: vertical;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+@media (max-width: 560px) {
+  .form-row {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* --- Simple state pages (404 / coming soon) --- */
+.state-page {
+  min-height: calc(100vh - var(--nav-h) - 260px);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 80px 24px;
+  gap: 10px;
+}
+
+.state-page__icon {
+  display: grid;
+  place-items: center;
+  width: 56px;
+  height: 56px;
+  border-radius: 16px;
+  background: var(--color-accent-soft);
+  color: var(--color-primary);
+  margin-bottom: 12px;
+}
+
+.state-page h1 {
+  font-size: 1.5rem;
+}
+
+.state-page p {
+  max-width: 380px;
+  margin-bottom: 12px;
+}
+
+.route-loading {
+  min-height: 60vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-ink-soft);
+  font-size: 0.95rem;
+}

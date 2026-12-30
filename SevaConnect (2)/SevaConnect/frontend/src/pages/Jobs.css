@@ -1,0 +1,123 @@
+.jobs-filterbar {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+.jobs-filterbar:hover {
+  transform: none;
+  box-shadow: none;
+}
+
+.jobs-filterbar__field {
+  flex: 1;
+  min-width: 200px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border: 1px solid var(--color-line);
+  border-radius: var(--radius-sm);
+  padding: 10px 14px;
+  color: var(--color-ink-soft);
+}
+
+.jobs-filterbar__field input {
+  border: none;
+  outline: none;
+  width: 100%;
+  font-size: 0.9rem;
+  background: transparent;
+  color: var(--color-ink);
+}
+
+.jobs-filterbar select {
+  padding: 10px 14px;
+  border: 1px solid var(--color-line);
+  border-radius: var(--radius-sm);
+  font-size: 0.9rem;
+  font-family: var(--font-body);
+  background: #fff;
+  color: var(--color-ink);
+}
+
+.job-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.job-skeleton {
+  height: 120px;
+}
+
+.job-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 22px;
+  flex-wrap: wrap;
+}
+
+.job-card__main {
+  display: flex;
+  gap: 16px;
+  flex: 1;
+  min-width: 260px;
+}
+
+.job-card__icon {
+  width: 46px;
+  height: 46px;
+  border-radius: 12px;
+  background: var(--color-accent-soft);
+  color: var(--color-primary);
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+}
+
+.job-card__main h3 {
+  font-size: 1.02rem;
+}
+
+.job-card__company {
+  font-size: 0.85rem;
+  margin-top: 2px;
+  color: var(--color-primary);
+  font-weight: 500;
+}
+
+.job-card__desc {
+  font-size: 0.87rem;
+  margin-top: 6px;
+  max-width: 480px;
+}
+
+.job-card__meta {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex-wrap: wrap;
+  margin-top: 10px;
+  font-size: 0.8rem;
+  color: var(--color-ink-soft);
+}
+
+.job-card__meta span {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.job-card__type {
+  background: var(--color-accent-soft);
+  color: var(--color-primary);
+}
+
+.job-card__posted {
+  color: #9a9bb8;
+}

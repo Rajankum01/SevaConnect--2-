@@ -1,0 +1,149 @@
+.sevabot-fab {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: var(--gradient-brand);
+  color: #fff;
+  display: grid;
+  place-items: center;
+  box-shadow: var(--shadow-lg);
+  z-index: 150;
+  transition: transform 0.15s ease;
+}
+
+.sevabot-fab:hover {
+  transform: scale(1.06);
+}
+
+.sevabot-panel {
+  position: fixed;
+  bottom: 92px;
+  right: 24px;
+  width: 340px;
+  max-width: calc(100vw - 32px);
+  height: 440px;
+  max-height: calc(100vh - 140px);
+  background: #fff;
+  border: 1px solid var(--color-line);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-lg);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  z-index: 150;
+}
+
+.sevabot-panel__head {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 16px;
+  border-bottom: 1px solid var(--color-line);
+}
+
+.sevabot-panel__icon {
+  width: 34px;
+  height: 34px;
+  border-radius: 10px;
+  background: var(--gradient-brand);
+  color: #fff;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+}
+
+.sevabot-panel__head strong {
+  font-family: var(--font-display);
+  font-size: 0.95rem;
+}
+
+.sevabot-panel__head p {
+  font-size: 0.72rem;
+  margin-top: 1px;
+}
+
+.sevabot-panel__messages {
+  flex: 1;
+  overflow-y: auto;
+  padding: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.sevabot-msg {
+  max-width: 85%;
+  padding: 10px 13px;
+  border-radius: var(--radius-md);
+  font-size: 0.86rem;
+  line-height: 1.5;
+}
+
+.sevabot-msg--bot {
+  align-self: flex-start;
+  background: var(--color-surface-alt);
+  color: var(--color-ink);
+  border-bottom-left-radius: 4px;
+}
+
+.sevabot-msg--user {
+  align-self: flex-end;
+  background: var(--gradient-brand);
+  color: #fff;
+  border-bottom-right-radius: 4px;
+}
+
+.sevabot-msg__cta {
+  margin-top: 8px;
+  padding: 7px 14px;
+  font-size: 0.78rem;
+  display: inline-flex;
+}
+
+.sevabot-panel__input {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px;
+  border-top: 1px solid var(--color-line);
+}
+
+.sevabot-panel__input input {
+  flex: 1;
+  border: 1px solid var(--color-line);
+  border-radius: var(--radius-pill);
+  padding: 9px 14px;
+  font-size: 0.85rem;
+  outline: none;
+  font-family: var(--font-body);
+}
+
+.sevabot-panel__input input:focus {
+  border-color: var(--color-primary);
+}
+
+.sevabot-panel__input button {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: var(--gradient-brand);
+  color: #fff;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+}
+
+@media (max-width: 480px) {
+  .sevabot-panel {
+    right: 16px;
+    left: 16px;
+    width: auto;
+  }
+
+  .sevabot-fab {
+    right: 16px;
+  }
+}

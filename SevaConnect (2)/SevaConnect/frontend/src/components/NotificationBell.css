@@ -1,0 +1,158 @@
+.bell {
+  position: relative;
+}
+
+.bell__btn {
+  position: relative;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background: var(--color-surface-alt);
+  color: var(--color-ink);
+  display: grid;
+  place-items: center;
+}
+
+.bell__badge {
+  position: absolute;
+  top: -3px;
+  right: -3px;
+  min-width: 18px;
+  height: 18px;
+  padding: 0 4px;
+  border-radius: 9px;
+  background: var(--color-danger);
+  color: #fff;
+  font-size: 0.68rem;
+  font-weight: 700;
+  display: grid;
+  place-items: center;
+}
+
+.bell__panel {
+  position: absolute;
+  top: calc(100% + 10px);
+  right: 0;
+  width: 320px;
+  max-width: calc(100vw - 32px);
+  background: #fff;
+  border: 1px solid var(--color-line);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-md);
+  z-index: 50;
+  overflow: hidden;
+}
+
+.bell__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 14px;
+  border-bottom: 1px solid var(--color-line);
+  font-size: 0.9rem;
+}
+
+.bell__mark {
+  background: none;
+  color: var(--color-primary);
+  font-size: 0.78rem;
+  font-weight: 600;
+}
+
+.bell__empty {
+  padding: 22px 14px;
+  text-align: center;
+  font-size: 0.85rem;
+  color: #9a9bb8;
+}
+
+.bell__list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  max-height: 340px;
+  overflow-y: auto;
+}
+
+.bell__item {
+  width: 100%;
+  text-align: left;
+  background: #fff;
+  padding: 11px 14px;
+  border-bottom: 1px solid var(--color-line);
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  font-size: 0.84rem;
+  line-height: 1.45;
+  color: var(--color-ink-soft);
+}
+
+.bell__item:hover {
+  background: var(--color-surface-alt);
+}
+
+.bell__item--unread {
+  background: var(--color-accent-soft);
+  color: var(--color-ink);
+  font-weight: 600;
+}
+
+.bell__item small {
+  font-size: 0.72rem;
+  font-weight: 400;
+  color: #9a9bb8;
+}
+
+.bell__btn--ring svg {
+  transform-origin: 50% 10%;
+  animation: bell-ring 0.9s ease-in-out 2;
+}
+
+.bell__btn--ring {
+  box-shadow: 0 0 0 4px rgba(99, 102, 241, 0.18);
+}
+
+@keyframes bell-ring {
+  0% {
+    transform: rotate(0);
+  }
+
+  15% {
+    transform: rotate(18deg);
+  }
+
+  30% {
+    transform: rotate(-16deg);
+  }
+
+  45% {
+    transform: rotate(12deg);
+  }
+
+  60% {
+    transform: rotate(-9deg);
+  }
+
+  75% {
+    transform: rotate(5deg);
+  }
+
+  100% {
+    transform: rotate(0);
+  }
+}
+
+.bell__tools {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.bell__sound {
+  background: none;
+  color: var(--color-ink-soft);
+  display: grid;
+  place-items: center;
+  padding: 2px;
+}

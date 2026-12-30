@@ -1,0 +1,134 @@
+.profile-modal {
+  max-width: 520px;
+}
+
+.profile-modal__top {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 18px;
+}
+
+.profile-modal__top h2 {
+  font-size: 1.2rem;
+}
+
+.profile-modal__top p {
+  font-size: 0.9rem;
+  margin-top: 2px;
+}
+
+.profile-modal__avatar {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.profile-modal__avatar--letter {
+  background: var(--gradient-brand);
+  color: #fff;
+  display: grid;
+  place-items: center;
+  font-family: var(--font-display);
+  font-size: 1.6rem;
+  font-weight: 700;
+}
+
+.profile-modal__badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 8px;
+}
+
+.profile-modal__stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+.profile-modal__stats > div {
+  background: var(--color-surface-alt);
+  border-radius: var(--radius-sm);
+  padding: 12px 8px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  color: var(--color-ink-soft);
+}
+
+.profile-modal__stats strong {
+  color: var(--color-ink);
+  font-size: 0.95rem;
+}
+
+.profile-modal__stats span {
+  font-size: 0.72rem;
+}
+
+.profile-modal__loc {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.88rem;
+  margin-bottom: 14px;
+}
+
+.profile-modal__section {
+  margin-bottom: 16px;
+}
+
+.profile-modal__section h4 {
+  font-size: 0.92rem;
+  margin-bottom: 6px;
+}
+
+.profile-modal__section p {
+  font-size: 0.88rem;
+  line-height: 1.6;
+}
+
+.profile-modal__muted {
+  color: #9a9bb8;
+}
+
+.profile-modal__reviews {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-height: 180px;
+  overflow-y: auto;
+}
+
+.profile-modal__reviews li {
+  background: var(--color-surface-alt);
+  border-radius: var(--radius-sm);
+  padding: 10px 12px;
+}
+
+.profile-modal__review-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.85rem;
+}
+
+.profile-modal__review-head span {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+@media (max-width: 480px) {
+  .profile-modal__stats {
+    grid-template-columns: 1fr;
+  }
+}

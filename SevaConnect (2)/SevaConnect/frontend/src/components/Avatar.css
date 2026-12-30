@@ -1,0 +1,18 @@
+.avatar {
+  display: inline-grid;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--gradient-brand);
+  color: #fff;
+  font-family: var(--font-display);
+  font-weight: 700;
+  flex-shrink: 0;
+  object-fit: cover;
+  overflow: hidden;
+}
+
+.avatar--photo {
+  background: var(--color-surface-alt);
+  border: 2px solid #fff;
+  box-shadow: 0 2px 8px rgba(20, 21, 43, 0.15);
+}
